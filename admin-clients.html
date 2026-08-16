@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>إدارة العملاء | إدارة حرفتي</title>
+<meta name="theme-color" content="#0A2E26">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800;900&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-role="admin" data-page="clients">
+
+<main class="page">
+  <div class="container">
+    <div class="page-head">
+      <h1>إدارة العملاء 👥</h1>
+      <p>إجمالي العملاء المسجلين: <b class="num" style="color:var(--brand-600)">8,421</b></p>
+    </div>
+    <div class="filter-bar">
+      <div class="in-group"><i data-icon="search" class="icn-sm"></i><input class="input" id="search-input" placeholder="ابحث بالاسم أو البريد أو الهاتف..."></div>
+      <div style="display:flex;gap:6px" id="status-filters">
+        <button class="chip on" data-s="all">الكل</button>
+        <button class="chip" data-s="active">نشط</button>
+        <button class="chip" data-s="blocked">محظور</button>
+      </div>
+    </div>
+    <div id="table-root"></div>
+  </div>
+</main>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

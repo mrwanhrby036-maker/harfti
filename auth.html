@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>تسجيل الدخول | حرفتي</title>
+<meta name="description" content="سجّل الدخول إلى حسابك على منصة حرفتي أو أنشئ حسابًا جديدًا كعميل أو حرفي.">
+<meta name="theme-color" content="#0A2E26">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800;900&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-role="public" data-page="auth" style="background:var(--surface)">
+
+<a class="auth-back" href="index.html"><i data-icon="arrow-right" class="icn-sm"></i> العودة للرئيسية</a>
+
+<div class="auth-wrap">
+  <!-- الجانب التسويقي -->
+  <aside class="auth-side">
+    <a class="logo" href="index.html" style="color:#fff">
+      <svg class="mark" viewBox="0 0 64 64"><defs><linearGradient id="lga" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0F8A6C"/><stop offset="1" stop-color="#0A5543"/></linearGradient></defs>
+      <rect width="64" height="64" rx="15" fill="url(#lga)"/><g transform="rotate(-45 32 32)"><rect x="19" y="17" width="26" height="13" rx="4" fill="#fff"/><rect x="27.5" y="26" width="9" height="26" rx="4" fill="#fff"/></g><circle cx="47" cy="17" r="5.5" fill="#F0A93C"/></svg>
+      <span>حرف<em style="color:var(--accent-400)">تي</em></span>
+    </a>
+    <div>
+      <div class="stars" style="color:var(--accent-400)">
+        <span class="row">★★★★★</span>
+      </div>
+      <p class="as-quote">"أول مرة أجرب منصة زي كده — الحرفي جه في المعاد، شغله كان ممتاز، والسعر اللي اتعرض هو اللي اتدفع بالظبط."</p>
+      <p style="color:#9DB8AC;font-size:13.5px;margin-top:10px;font-weight:700">— منى الشاذلي، عميلة من القاهرة</p>
+      <div class="as-stats">
+        <div><div class="v num">+12,000</div><div class="l">حرفي موثق</div></div>
+        <div><div class="v num">+45,000</div><div class="l">مهمة منجزة</div></div>
+        <div><div class="v num">4.8 ★</div><div class="l">متوسط التقييم</div></div>
+      </div>
+    </div>
+    <p style="font-size:12px;color:#6E877D">© 2026 حرفتي | Herfati</p>
+  </aside>
+
+  <!-- النماذج -->
+  <div class="auth-main">
+    <div class="auth-card">
+      <div class="auth-logo"><a class="logo" href="index.html">
+        <svg class="mark" viewBox="0 0 64 64"><defs><linearGradient id="lgb" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0F8A6C"/><stop offset="1" stop-color="#0A5543"/></linearGradient></defs>
+        <rect width="64" height="64" rx="15" fill="url(#lgb)"/><g transform="rotate(-45 32 32)"><rect x="19" y="17" width="26" height="13" rx="4" fill="#fff"/><rect x="27.5" y="26" width="9" height="26" rx="4" fill="#fff"/></g><circle cx="47" cy="17" r="5.5" fill="#F0A93C"/></svg>
+        <span>حرف<em>تي</em></span>
+      </a></div>
+
+      <div class="auth-tabs">
+        <button class="at on" data-mode="login">تسجيل الدخول</button>
+        <button class="at" data-mode="register">إنشاء حساب</button>
+      </div>
+
+      <!-- تسجيل الدخول -->
+      <div id="login-box">
+        <form id="login-form" novalidate>
+          <div class="field">
+            <label>البريد الإلكتروني</label>
+            <input class="input" id="l-email" type="email" placeholder="name@example.com" autocomplete="email">
+            <span class="err-msg">أدخل بريدًا إلكترونيًا صحيحًا</span>
+          </div>
+          <div class="field">
+            <label>كلمة المرور</label>
+            <div style="position:relative">
+              <input class="input" id="l-pass" type="password" placeholder="••••••••" autocomplete="current-password">
+              <button type="button" class="pass-tog" data-for="#l-pass" aria-label="إظهار كلمة المرور"><i data-icon="eye" class="icn-sm"></i></button>
+            </div>
+            <span class="err-msg">أدخل كلمة المرور</span>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:16px">
+            <label class="check"><input type="checkbox" checked> تذكرني</label>
+            <a href="#" id="forgot-link" style="color:var(--brand-600);font-size:13px;font-weight:700">نسيت كلمة المرور؟</a>
+          </div>
+          <button class="btn b-primary b-lg w-100" type="submit">دخول <i data-icon="arrow-left"></i></button>
+        </form>
+      </div>
+
+      <!-- إنشاء حساب -->
+      <div id="reg-box" hidden>
+        <div class="role-cards">
+          <button type="button" class="rc on" data-role="client"><i data-icon="user"></i><div class="t">أنا عميل</div><div class="d">أحتاج خدمات منزلية</div></button>
+          <button type="button" class="rc" data-role="provider"><i data-icon="briefcase"></i><div class="t">أنا حرفي</div><div class="d">أقدم خدماتي للعملاء</div></button>
+        </div>
+        <form id="reg-form" novalidate>
+          <div class="field"><label>الاسم الكامل</label><input class="input" id="r-name" placeholder="مثال: أحمد مصطفى" autocomplete="name"><span class="err-msg">اكتب اسمك (3 أحرف على الأقل)</span></div>
+          <div class="field"><label>رقم الهاتف</label><input class="input num" id="r-phone" placeholder="01xxxxxxxxx" inputmode="numeric" autocomplete="tel"><span class="err-msg">رقم مصري صحيح يبدأ بـ 01</span></div>
+          <div class="field"><label>البريد الإلكتروني</label><input class="input" id="r-email" type="email" placeholder="name@example.com" autocomplete="email"><span class="err-msg">أدخل بريدًا إلكترونيًا صحيحًا</span></div>
+          <div class="field">
+            <label>كلمة المرور</label>
+            <div style="position:relative">
+              <input class="input" id="r-pass" type="password" placeholder="6 أحرف على الأقل" autocomplete="new-password">
+              <button type="button" class="pass-tog" data-for="#r-pass" aria-label="إظهار كلمة المرور"><i data-icon="eye" class="icn-sm"></i></button>
+            </div>
+            <span class="err-msg">كلمة مرور قصيرة (6 أحرف على الأقل)</span>
+          </div>
+          <label class="check" style="margin-bottom:16px"><input type="checkbox" id="r-agree"> أوافق على <a href="#" style="color:var(--brand-600);font-weight:700">الشروط والأحكام</a> وسياسة الخصوصية</label>
+          <button class="btn b-primary b-lg w-100" type="submit">إنشاء الحساب <i data-icon="arrow-left"></i></button>
+        </form>
+      </div>
+
+      <!-- حسابات تجريبية -->
+      <div class="demo-box" id="demo-box">
+        <div class="d-t"><i data-icon="sparkles" class="icn-sm"></i> جرّب المنصة بحساب تجريبي (بنقرة واحدة)</div>
+        <div class="d-btns"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

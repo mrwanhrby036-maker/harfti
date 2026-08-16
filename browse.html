@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>تصفح الخدمات والحرفيين | حرفتي</title>
+<meta name="description" content="ابحث وفلتر بين آلاف الخدمات والحرفيين الموثقين على منصة حرفتي حسب التصنيف والسعر والتقييم والمدينة.">
+<meta name="theme-color" content="#0A2E26">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800;900&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-role="public" data-page="browse">
+
+<main class="page">
+  <section class="browse-head">
+    <div class="container in">
+      <div>
+        <h1>ابحث عن الخدمة اللي محتاجها 🔍</h1>
+        <p style="color:#B7CBC2;font-size:14px">آلاف الخدمات من حرفيين موثقين في مدينتك</p>
+      </div>
+      <div class="browse-search">
+        <i data-icon="search" class="icn-sm" style="color:var(--ink-400)"></i>
+        <input class="input" id="browse-q" placeholder="جرب: صيانة تكييف، دهان، نجار..." autocomplete="off">
+        <select class="select" id="browse-cat" style="border-inline-start:1px solid var(--line);border-radius:0;min-width:150px"></select>
+        <select class="select" id="browse-city" style="min-width:130px"></select>
+        <button class="btn b-accent b-sm" id="filters-toggle" style="display:none"><i data-icon="filter" class="icn-sm"></i> فلاتر</button>
+      </div>
+    </div>
+  </section>
+
+  <div class="container">
+    <div class="browse-layout">
+      <!-- الفلاتر -->
+      <aside class="filters" id="filters-box">
+        <h4><i data-icon="filter" class="icn-sm"></i> تخصيص النتائج</h4>
+        <div class="f-group">
+          <div class="fg-t">التقييم</div>
+          <label><input type="radio" name="f-rating" value="0" data-f-rating checked> أي تقييم</label>
+          <label><input type="radio" name="f-rating" value="4" data-f-rating> 4 نجوم فأكثر</label>
+          <label><input type="radio" name="f-rating" value="4.5" data-f-rating> 4.5 نجوم فأكثر</label>
+        </div>
+        <div class="f-group">
+          <div class="fg-t">الحد الأقصى للسعر <span class="num bold" id="price-out" style="color:var(--brand-600)">بدون حد</span></div>
+          <input type="range" class="range" id="f-price" min="0" max="3000" step="50" value="0">
+        </div>
+        <div class="f-group">
+          <div class="fg-t">التوفر</div>
+          <div class="switch-row"><span style="font-size:13.5px;font-weight:700">متاح الآن فقط</span><span class="switch" id="f-avail-sw"><input type="checkbox" id="f-avail" hidden></span></div>
+          <div class="switch-row" style="border-bottom:0"><span style="font-size:13.5px;font-weight:700">حرفيون موثقون فقط</span><span class="switch" id="f-verified-sw"><input type="checkbox" id="f-verified" hidden></span></div>
+        </div>
+        <div class="f-group">
+          <div class="fg-t">الترتيب حسب</div>
+          <select class="select" id="browse-sort">
+            <option value="popular">الأكثر طلبًا</option>
+            <option value="rating">الأعلى تقييمًا</option>
+            <option value="priceAsc">السعر: من الأقل</option>
+            <option value="priceDesc">السعر: من الأعلى</option>
+          </select>
+        </div>
+        <button class="btn b-outline b-sm w-100" id="filters-reset" style="margin-top:14px">إعادة ضبط الفلاتر</button>
+      </aside>
+
+      <!-- النتائج -->
+      <div style="min-width:0">
+        <div class="results-head">
+          <div class="big-tabs">
+            <button class="bt on" data-mode="services"><i data-icon="grid" class="icn-sm"></i> الخدمات</button>
+            <button class="bt" data-mode="providers"><i data-icon="briefcase" class="icn-sm"></i> الحرفيون</button>
+          </div>
+        </div>
+        <div class="active-filters" id="active-filters"></div>
+        <div class="result-bar">
+          <span class="r-count" id="r-count">جاري التحميل...</span>
+        </div>
+        <div class="grid g-auto" id="results"></div>
+        <div style="text-align:center;margin-top:24px"><button class="btn b-outline" id="load-more" hidden>عرض المزيد <i data-icon="chevron-down" class="icn-sm"></i></button></div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

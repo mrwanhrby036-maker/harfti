@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>حرفتي | Herfati — منصة الحرفيين والخدمات المنزلية في مصر</title>
+<meta name="description" content="حرفتي: احجز حرفيًا محترفًا ومُقيَّمًا في دقائق — سباكة، كهرباء، نجارة، تكييف، نظافة وأكثر. شغل مضمون وأسعار عادلة.">
+<meta name="theme-color" content="#0A2E26">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800;900&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-role="public" data-page="landing">
+
+<!-- شريط الإعلان -->
+<div class="announce" id="announce">
+  🎉 خصم <b>20%</b> على أول طلب لك — استخدم الكود <b>HERFATI20</b>
+  <button class="a-x" id="announce-x" aria-label="إغلاق"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+</div>
+
+<main class="page">
+  <!-- ================= HERO ================= -->
+  <section class="hero">
+    <div class="container in">
+      <div data-animate>
+        <span class="kicker">منصة الخدمات الحرفية الأولى في مصر 🇪🇬</span>
+        <h1>شغلك في <em>أيدي أمينة</em><br>من أول مكالمة للتسليم</h1>
+        <p class="lead">احجز حرفيًا محترفًا ومُقيَّمًا من جيرانك في دقائق — سباكة، كهرباء، نجارة، تكييف وأكثر. أسعار عادلة، مواعيد مضمونة، وشغل عليه ضمان حقيقي.</p>
+
+        <!-- البحث -->
+        <div class="hero-search" id="hero-search-box">
+          <span class="hs-ic"><svg class="icn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg></span>
+          <input class="input" id="hero-q" placeholder="ابحث عن خدمة أو حرفي... مثل: تسليك بالوعة" autocomplete="off">
+          <select class="select" id="hero-cat">
+            <option value="">كل التصنيفات</option>
+          </select>
+          <button class="btn b-accent" id="hero-go">ابحث الآن</button>
+          <div class="suggest" id="hero-suggest"></div>
+        </div>
+
+        <div class="hero-chips">
+          <button class="chip" data-q="تسليك بالوعة">تسليك بالوعة</button>
+          <button class="chip" data-q="صيانة تكييف">صيانة تكييف</button>
+          <button class="chip" data-q="دهان شقة">دهان شقة</button>
+          <button class="chip" data-q="تنظيف">تنظيف شامل</button>
+          <button class="chip" data-q="كهرباء">أعطال كهرباء</button>
+        </div>
+
+        <div class="trust-row">
+          <div class="tr-item"><div class="v num">+<span class="c-providers">1,200</span></div><div class="l">حرفي موثق</div></div>
+          <div class="tr-item"><div class="v num"><span class="c-orders">45,000</span></div><div class="l">مهمة منجزة</div></div>
+          <div class="tr-item"><div class="v num"><span class="c-rating">4.8</span> ★</div><div class="l">متوسط التقييم</div></div>
+          <div class="tr-item"><div class="v num">96%</div><div class="l">التزام بالمواعيد</div></div>
+        </div>
+      </div>
+
+      <div class="hero-visual" data-animate>
+        <img src="hero.jpg" alt="حرفي محترف من منصة حرفتي" fetchpriority="high">
+        <div class="float-card fc-1">
+          <span style="width:42px;height:42px;border-radius:12px;background:var(--brand-50);color:var(--brand-600);display:grid;place-items:center"><svg class="icn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m4.5 12.5 5 5L19.5 7"/></svg></span>
+          <div><div class="fc-t">تم قبول طلبك</div><div class="fc-s">أحمد سمير · خلال 5 دقائق</div></div>
+        </div>
+        <div class="float-card fc-2">
+          <span style="width:42px;height:42px;border-radius:12px;background:var(--accent-50);color:var(--accent-600);display:grid;place-items:center"><svg class="icn" viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="m12 2.8 2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.5l-5.8 3.2 1.1-6.5L2.6 9.6l6.5-.9z"/></svg></span>
+          <div><div class="fc-t">تقييم 5 نجوم</div><div class="fc-s">من منى الشاذلي</div></div>
+        </div>
+        <div class="float-card fc-3">
+          <span style="width:42px;height:42px;border-radius:12px;background:var(--success-soft);color:var(--success);display:grid;place-items:center"><svg class="icn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 3l7 3v5.2c0 4.4-2.8 7.6-7 9.8-4.2-2.2-7-5.4-7-9.8V6z"/><path d="m8.7 11.8 2.3 2.3 4.4-4.7"/></svg></span>
+          <div><div class="fc-t">ضمان حرفتي</div><div class="fc-s">شغل مضمون 100%</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= التصنيفات ================= -->
+  <section class="sec">
+    <div class="container">
+      <div class="sec-head" data-animate>
+        <div><span class="kicker">تصفح حسب المجال</span><h2>كل الحرف اللي محتاجها في مكان واحد</h2></div>
+        <a class="link-more" href="browse.html">كل الخدمات <i data-icon="chevron-left" class="icn-sm"></i></a>
+      </div>
+      <div class="grid g-auto" id="cats-grid" style="grid-template-columns:repeat(auto-fill,minmax(160px,1fr))"></div>
+    </div>
+  </section>
+
+  <!-- ================= كيف تعمل ================= -->
+  <section class="sec how" id="how">
+    <div class="container">
+      <div class="sec-head" data-animate>
+        <div><span class="kicker">بسيطة وسريعة</span><h2>3 خطوات وتخلص</h2></div>
+      </div>
+      <div class="grid g-3" style="margin-top:20px">
+        <div class="card how-card" data-animate><span class="num">1</span>
+          <span class="h-ic"><i data-icon="search" data-size="lg"></i></span>
+          <h3>اطلب الخدمة</h3><p>حدد اللي محتاجه: تسليك بالوعة، صيانة تكييف، دهان شقة… واختار الميعاد المناسب ليك.</p></div>
+        <div class="card how-card" data-animate><span class="num">2</span>
+          <span class="h-ic"><i data-icon="shield-check" data-size="lg"></i></span>
+          <h3>اختر حرفيك</h3><p>قارن بين الحرفيين الموثقين حسب التقييمات والأسعار، وتابع حالة طلبك لحظة بلحظة.</p></div>
+        <div class="card how-card" data-animate><span class="num">3</span>
+          <span class="h-ic"><i data-icon="check-circle" data-size="lg"></i></span>
+          <h3>استلم شغلك</h3><p>ادفع كاش بعد إتمام الشغل أو عبر محفظة حرفتي — وقيّم تجربتك لمساعدة جيرانك.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= حرفيون مميزون ================= -->
+  <section class="sec">
+    <div class="container">
+      <div class="sec-head" data-animate>
+        <div><span class="kicker">مُقيَّمون من عملاء حقيقيين</span><h2>حرفيون مميزون قريبون منك</h2></div>
+        <a class="link-more" href="browse.html?mode=providers">كل الحرفيين <i data-icon="chevron-left" class="icn-sm"></i></a>
+      </div>
+      <div class="grid g-auto" id="feat-providers"></div>
+    </div>
+  </section>
+
+  <!-- ================= خدمات الأكثر طلبًا ================= -->
+  <section class="sec" style="padding-top:0">
+    <div class="container">
+      <div class="sec-head" data-animate>
+        <div><span class="kicker">الأكثر طلبًا هذا الشهر</span><h2>خدمات عليها الطلب</h2></div>
+        <a class="link-more" href="browse.html">تصفح الكل <i data-icon="chevron-left" class="icn-sm"></i></a>
+      </div>
+      <div class="grid g-auto" id="top-services"></div>
+    </div>
+  </section>
+
+  <!-- ================= آراء العملاء ================= -->
+  <section class="sec" style="background:var(--surface);border-block:1px solid var(--line)">
+    <div class="container">
+      <div class="sec-head" data-animate>
+        <div><span class="kicker">ثقة تستحقها</span><h2>ماذا يقول عملاؤنا؟</h2></div>
+      </div>
+      <div class="grid g-3" id="testimonials"></div>
+    </div>
+  </section>
+
+  <!-- ================= CTA ================= -->
+  <section class="sec">
+    <div class="container">
+      <div class="cta-band" data-animate>
+        <div class="cta-img"><img src="p1.jpg" alt="انضم كحرفي إلى منصة حرفتي"></div>
+        <div style="position:relative;flex:1">
+          <h2>أنت حرفي شاطر؟ انضم إلى حرفتي وخلّي الشغل يجيلك لحد باب الورشة</h2>
+          <p>أكثر من 45 ألف مهمة بانتظار حرفيين محترفين مثلك. سجّل مجانًا، اعرض خدماتك، واستقبل طلبات عملاء منطقتك.</p>
+          <div class="cta-actions">
+            <a class="btn b-accent b-lg" href="auth.html?mode=register&role=provider">سجّل كحرفي مجانًا <i data-icon="arrow-left"></i></a>
+            <a class="btn b-white b-lg" href="auth.html?mode=register">أنشئ حساب عميل</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
